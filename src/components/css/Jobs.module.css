@@ -1,0 +1,116 @@
+.page {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background-color: black;
+    margin-top: 4rem;
+    border-radius: 5px;
+
+}
+
+/* Heading */
+.page h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Search Form */
+.searchForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.searchForm input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.searchForm button {
+    padding: 10px 16px;
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.searchForm button:hover {
+    background: #0b5ed7;
+}
+
+/* Job List */
+.jobsList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Job Card */
+.jobCard {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.jobCard h3 a {
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+.jobCard h3 a:hover {
+    text-decoration: underline;
+}
+
+.meta {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.pagination button {
+    padding: 8px 14px;
+    border: none;
+    background: #0d6efd;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.pagination button:disabled {
+    background: #9bbcf4;
+    cursor: default;
+}
+
+.pagination span {
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .searchForm {
+        flex-direction: column;
+    }
+
+    .pagination {
+        flex-direction: column;
+        gap: 6px;
+    }
+}
